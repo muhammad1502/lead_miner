@@ -1,0 +1,29 @@
+# Dependency directories
+node_modules/
+venv/
+env/
+.env
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local databases
+*.db
+leadminer.db
+
+# Build artifacts
+dist/
+build/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
